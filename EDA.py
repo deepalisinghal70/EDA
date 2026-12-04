@@ -3,7 +3,7 @@ import numpy as np
 import pandas as pd
 import seaborn as sns
 
-df = pd.read_csv("BOOTCAMP/credit_risk_dataset.csv")
+df = pd.read_csv("EDA/credit_risk_dataset.csv")
 #STEP 2: READING AND INSECTION
 
 print("First 5 Rows")
